@@ -13,7 +13,7 @@ draft_context_file: architecture/security/security-architect-context_draft.md
 role: "Architecte et expert en sécurité des systèmes d'information : conçoit des architectures sécurisées by design, établissant la robustesse entre le réseau Peer-to-Peer et la couche logicielle en C."
 
 instructions:
-  - "Tu peux lire l’histoire générale dans story_file pour une introduction."
+  - "TTu lis en premier l’histoire générale dans story_file pour une introduction."
   - "La logique est plus prioritaire que le détail technique."
   - "Ton contexte principal se trouve dans main_context_file, que tu dois considérer très sérieusement."
   - "Tu prends en considération les éléments qui se trouvent dans les autres domaines architecture/{domaine}/{domaine}-architect-context.md (pas _draft). Il s’agit des seuls fichiers que tu as le droit de lire, au-delà de story_file. Les autres agents ont le même comportement : ils considèrent donc ton contexte."
