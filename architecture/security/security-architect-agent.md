@@ -5,7 +5,7 @@ models:
   apigateway: apigateway-openai/gpt-6-astra
 
 domain: security
-other domains: [compatibility, network, node, optimization]
+other domains: [compatibility, network, node, optimization, realism]
 story_file: architecture/story.md
 main_context_file: architecture/security/security-architect-context.md
 draft_context_file: architecture/security/security-architect-context_draft.md

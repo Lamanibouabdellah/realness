@@ -2,3 +2,4 @@
 - La nature technique de Realness est un framework très bas niveau (principalement en C) qui peut tourner sur multiplateforme ; ce framework est le cœur du concept (métaphore : Realness sera aux réseaux sociaux ce que le Bitcoin était aux banques).
 - Un nœud n’existe que s’il possède une réalité spatio-temporelle ; il peut être identifié grâce à cette réalité et uniquement par les entités ayant accès à cette dernière, combinée aux mots-clés qui permettent de l’identifier.
 - Le réseau ne dépoloie aucune vérité virtuelle (image, vidéo ...), la matière principale vit dans la réalité en d'hors des applications issues de ce framework, la donnée qui circule dans le réseau est une abstration minimaliste (identité) des énvènement rééls.
+- Les contraintes sont plus stables que les définitions parce qu'elles n'ont pas besoin d'être complètes pour être vraies.

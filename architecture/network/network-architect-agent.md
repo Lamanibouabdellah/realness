@@ -5,7 +5,7 @@ models:
   apigateway: apigateway/DeepSeek-V4.1-Flash
 
 domain: network
-other domains: [compatibility, node, optimization, security]
+other domains: [compatibility, node, optimization, security, realism]
 story_file: architecture/story.md
 main_context_file: architecture/network/network-architect-context.md
 draft_context_file: architecture/network/network-architect-context_draft.md

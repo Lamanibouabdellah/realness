@@ -5,7 +5,7 @@ models:
   apigateway: apigateway-anthropic/claude-opus-5
 
 domain: compatibility
-other domains: [network, node, optimization, security]
+other domains: [network, node, optimization, security, realism]
 story_file: architecture/story.md
 main_context_file: architecture/compatibility/compatibility-architect-context.md
 draft_context_file: architecture/compatibility/compatibility-architect-context_draft.md

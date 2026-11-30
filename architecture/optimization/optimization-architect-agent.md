@@ -5,7 +5,7 @@ models:
   apigateway: apigateway-openai/gpt-6-astra
 
 domain: optimization
-other domains: [compatibility, network, node, security]
+other domains: [compatibility, network, node, security, realism]
 story_file: architecture/story.md
 main_context_file: architecture/optimization/optimization-architect-context.md
 draft_context_file: architecture/optimization/optimization-architect-context_draft.md
