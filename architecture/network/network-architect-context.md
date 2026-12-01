@@ -1,4 +1,4 @@
-- 1: Bootstrap P2P = 4 piliers complémentaires couvrant tous les critères matrice (zero-infra, update sans release, anti-censure, scale, cold-start, NAT traversal) :
+- Bootstrap P2P = 4 piliers complémentaires couvrant tous les critères matrice (zero-infra, update sans release, anti-censure, scale, cold-start, NAT traversal) :
   1) Hardcoded multiaddrs (build-time, cold-start garanti, zero-infra)
   2) DNSaddr / DNS seeds TXT signés (mise à jour sans release, scale, cold-start)
   3) mDNS / DNS-SD LAN (`_realness._tcp.local`, zero-infra, anti-censure, NAT traversal local)
